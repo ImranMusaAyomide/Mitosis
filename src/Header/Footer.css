@@ -1,0 +1,122 @@
+/* Container for the whole footer */
+.footer {
+    background-color: #ffffff;
+    padding: 60px 40px; /* Adjust vertical/horizontal padding as needed */
+    width: 100%;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  }
+  
+  .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Allows stacking on mobile */
+    gap: 40px;
+  }
+  
+  /* --- Left Side (Brand) --- */
+  .footer-brand {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Pushes copyright to bottom */
+    max-width: 300px;
+    min-height: 200px; /* Ensures height aligns with lists */
+  }
+  
+  .footer-logo-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .footer-logo {
+    width: 30px; /* Adjust based on your actual logo file */
+    height: auto;
+  }
+  
+  .brand-name {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #000;
+    letter-spacing: 0.5px;
+  }
+  
+  .footer-tagline {
+    font-size: 1rem;
+    color: #333;
+    margin: 0;
+    font-style: italic; /* Matches the "The Network..." style */
+    margin-bottom: auto; /* Pushes copyright down */
+  }
+  
+  .copyright-text {
+    font-size: 0.85rem;
+    color: #888;
+    margin-top: 40px;
+  }
+  
+  /* --- Right Side (Links) --- */
+  .footer-links-container {
+    display: flex;
+    gap: 80px; /* Space between columns */
+  }
+  
+  .footer-column {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .column-title {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  
+  .link-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* Vertical spacing between links */
+  }
+  
+  .link-list li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+  }
+  
+  .link-list li a:hover {
+    color: #000;
+    text-decoration: underline;
+  }
+  
+  /* --- Mobile Responsiveness --- */
+  @media (max-width: 768px) {
+    .footer-container {
+      flex-direction: column;
+      gap: 60px;
+    }
+    
+    .footer-links-container {
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: space-between;
+    }
+    
+    .footer-brand {
+      min-height: auto;
+    }
+    
+    .copyright-text {
+      margin-top: 20px;
+    }
+  }

@@ -1,0 +1,274 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.migration-page-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #E6E8EB; /* Light grey base */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    position: relative;
+    overflow-x: hidden;
+  }
+  
+  /* The Purple Background Blur */
+  .purple-blur {
+    position: absolute;
+    top: 10%;
+    left: -10%;
+    width: 50vw;
+    height: 60vh;
+    background: radial-gradient(circle, rgba(120, 100, 240, 0.25) 0%, rgba(255,255,255,0) 70%);
+    filter: blur(60px);
+    z-index: 0;
+    pointer-events: none;
+  }
+  
+  .migration-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    position: relative;
+    z-index: 1; /* Above the blur */
+  }
+  
+  .migration-card {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  /* --- Typography --- */
+  .migration-title {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #000;
+    margin-bottom: 5px;
+  }
+  
+  .migration-subtitle {
+    color: #555;
+    font-size: 0.95rem;
+    font-style: italic;
+    line-height: 1.5;
+    margin-bottom: 15px;
+  }
+  
+  /* --- Section Labels --- */
+  .section-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 10px;
+  }
+  
+  /* --- Network Selector --- */
+  .network-section {
+    margin-bottom: 10px;
+  }
+  
+  .network-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .network-pill {
+    background: transparent;
+    border: none;
+    padding: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 20px;
+    opacity: 0.5;
+    transition: all 0.2s;
+  }
+  
+  .network-pill.selected {
+    background-color: #ffffff;
+    padding: 8px 16px 8px 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    opacity: 1;
+  }
+  
+  .network-name {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #000;
+  }
+  
+  /* --- Address Inputs --- */
+  .address-section {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .address-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .address-input-wrapper {
+    background-color: #E0E2E7; /* Darker grey/blue input background */
+    border-radius: 8px;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .address-icon-left {
+    width: 24px;
+    height: 24px;
+    background-color: #d0d2d8;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #555;
+    font-size: 12px;
+  }
+  
+  .address-field {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+    color: #333;
+  }
+  
+  .address-field::placeholder {
+    color: #777;
+  }
+  
+  .arrow-icon {
+    color: #888;
+    font-size: 1.2rem;
+  }
+  
+  /* --- Main Input Cards (Receive / Deposit) --- */
+  .input-card {
+    background-color: #F7F7F8; /* Very light grey/white */
+    border: 1px solid #E5E5E5; /* Subtle border */
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+  }
+  
+  .input-label {
+    font-size: 1rem;
+    color: #666;
+    font-weight: 500;
+  }
+  
+  .input-row-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .big-input {
+    font-size: 2.5rem;
+    background: transparent;
+    border: none;
+    outline: none;
+    width: 60%;
+    font-weight: 500;
+    color: #222;
+  }
+  
+  .big-input::placeholder {
+    color: #444;
+  }
+  
+  /* Token Selector */
+  .token-pill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+  }
+  
+  .token-icon-circle {
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(135deg, #ccff00, #00ffaa);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .token-text {
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+  
+  .sub-value {
+    font-size: 0.85rem;
+    color: #666;
+  }
+  
+  /* --- Footer & Button --- */
+  .fee-info-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: #333;
+    font-weight: 600;
+    padding: 0 5px;
+  }
+  
+  .connect-wallet-action {
+    width: 100%;
+    padding: 18px;
+    border-radius: 8px;
+    border: none;
+    background-color: #E0E4EB; /* Matches the button in image */
+    color: #111;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 10px;
+  }
+  
+  .connect-wallet-action:hover {
+    background-color: #ced2d9;
+  }
+  
+  /* --- Responsive --- */
+  @media (max-width: 600px) {
+    .purple-blur {
+      width: 80vw;
+    }
+    .migration-title {
+      font-size: 1.5rem;
+    }
+    .big-input {
+      font-size: 2rem;
+    }
+  }

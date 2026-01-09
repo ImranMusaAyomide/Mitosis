@@ -1,0 +1,82 @@
+header {
+    width: 95%;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+.links a {
+    text-decoration: none;
+    margin: 15px;
+    color: #000;
+}
+.icon-space > img {
+    margin: 7px;
+    cursor: pointer;
+    width: 20px;
+}
+.btn-con button {
+    border-radius: 100px;
+    padding: 10px 25px;
+    border: .1px solid #A69C9C;
+    cursor: pointer;    
+} 
+#menu-icon {
+  display: none;
+}
+
+/* --- Mobile Responsive Styles --- */
+@media (max-width: 768px) {
+  
+    /* 1. Change the main header container to stack vertically */
+    header {
+      display: flex;
+      flex-direction: row;
+      height: auto;       /* Allow height to grow with content */
+      padding: 20px 0;    /* Add some breathing room top/bottom */
+      gap: 20px;          /* Space between the stacked sections */
+    }
+  
+    /* 2. Arrange the links vertically */
+    .links {
+      display: none;
+    }
+  
+    .links a {
+      margin: 5px 0;      /* Reduce side margins, add vertical spacing */
+      font-size: 1.1rem;  /* Make text slightly larger for touch */
+      display: block;
+    }
+  
+    /* 3. Center the icons */
+    .icon-space {
+      width: 100%;
+      display: none;
+      justify-content: center;
+      gap: 15px; /* Add space between icons */
+    }
+    
+    .icon-space > img {
+      margin: 0; /* Reset generic margin */
+      width: 24px; /* Slightly larger for mobile */
+    }
+  
+    /* 4. Make the button prominent and easy to tap */
+    .btn-con {
+      width: 100%;
+      display: none;
+      justify-content: center;
+    }
+  
+    .btn-con button {
+      width: 80%; /* Make button span most of the screen width */
+      padding: 12px 0; /* Taller button for easier tapping */
+    }
+    #menu-icon {
+      display: inline-block;
+      margin: 20px;
+      cursor: pointer;
+    }
+  }
