@@ -5,7 +5,7 @@ import Wallet from '../assets/wallet.svg'
 import Gas from '../assets/gas.svg'
 import { Link } from 'react-router-dom'
 // import Base from '../assets/base.svg'
-import './header.css'
+import './Header.css'
 const Header = () => {
   return (
     <header >
